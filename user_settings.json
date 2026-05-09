@@ -1,0 +1,14 @@
+{
+  "notifications_enabled": true,
+  "allowed_types": [
+    "Експорт",
+    "Прийом товару"
+  ],
+  "allowed_periods": [
+    "Ранок",
+    "День",
+    "Вечір"
+  ],
+  "allowed_responsibles": [],
+  "check_interval": 300
+}
